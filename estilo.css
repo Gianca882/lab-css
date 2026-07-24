@@ -1,0 +1,104 @@
+/* Fondo de toda la página */
+body {
+    background-color: #5bc0eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+/* Título con degradado de colores de Guatemala */
+h1 {
+    background: linear-gradient(to right, #4997d0, #6db7df, #4997d0);
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Sección principal con apariencia de tarjeta */
+.principal {
+    background-color: white;
+    width: 70%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #397da8;
+}
+
+/* Botón animado */
+.boton-animado {
+    background-color: #4997d0;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Animación del botón */
+.boton-animado:hover {
+    background-color: #2f6f9f;
+    transform: scale(1.1);
+}
+
+/* Imagen */
+.imagen {
+    width: 400px;
+    margin: 20px;
+    transition: 0.5s;
+}
+
+/* La imagen aumenta de tamaño */
+.imagen:hover {
+    transform: scale(1.2);
+}
+
+/* Botón con sombra */
+.boton-sombra {
+    background-color: #4997d0;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Sombra animada */
+.boton-sombra:hover {
+    box-shadow: 0 0 20px #4997d0;
+}
+
+/* Tarjeta */
+.tarjeta {
+    background-color: #eaf6fc;
+    width: 250px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #4997d0;
+    transition: 0.3s;
+}
+
+/* La tarjeta se eleva */
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px #397da8;
+}
+
+/* Pie de página */
+footer {
+    background-color: #3d83b5;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Imagen pequeña del autor */
+.foto-autor {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
